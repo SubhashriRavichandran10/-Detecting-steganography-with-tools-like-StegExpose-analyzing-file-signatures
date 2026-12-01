@@ -25,6 +25,7 @@ flowchart TD
 ### Step 1:
 Install StegExpose or use the JAR version to detect steganography in image files.
 
+
 ### Step 2:
 Run StegExpose on a directory of suspected image files using the command:
 
@@ -46,6 +47,10 @@ java -jar StegExpose.jar suspect.jpg
 ```
 ## OUTPUT:
 List of Images with Steganography Detection Scores and File Signature Details
+<img width="2170" height="725" alt="image" src="https://github.com/user-attachments/assets/f91415a1-33cc-458d-8d69-9fb18ba6f107" />
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/26e3d818-2108-4885-990b-95d1713b01bd" />
+<img width="1409" height="1117" alt="image" src="https://github.com/user-attachments/assets/17edfbfa-cc79-4ee2-b125-f582e4ff838d" />
+
 
 ## RESULT:
 Hidden data was successfully detected and file signatures were analyzed for irregularities.
